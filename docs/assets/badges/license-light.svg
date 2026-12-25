@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="0 0 96 30" role="img" aria-label="GPL-3.0">
-  <rect x="0.5" y="0.5" width="95" height="29" rx="14.5" fill="#EADDFF" stroke="#D0BCFF" stroke-width="1"/>
-  <rect x="4" y="4" width="22" height="22" rx="8.5" fill="#D0BCFF"/>
-  <g transform="translate(8.5, 8.5) scale(0.54)" fill="#21005D">
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="30" viewBox="0 0 98 30" role="img" aria-label="GPL-3.0">
+  <rect x="0.5" y="0.5" width="97" height="29" rx="14.5" fill="#FFD8E4" stroke="#FFB8CE" stroke-width="1"/>
+  <rect x="4" y="4" width="22" height="22" rx="8.5" fill="#FFB8CE"/>
+  <g transform="translate(8.5, 8.5) scale(0.54)" fill="#31111D">
     <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1 14l-3.5-3.5 1.41-1.41L11 13.17l4.59-4.58L17 10l-6 6z"/>
   </g>
-  <text x="33" y="19" fill="#21005D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">GPL-3.0</text>
+  <text x="33" y="19" fill="#31111D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">GPL-3.0</text>
 </svg>

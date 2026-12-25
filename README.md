@@ -20,28 +20,32 @@
 <p>
   <a href="https://github.com/mrx7014/PulseDL/actions/workflows/android-build.yml">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/ci-build-dark.svg" />
-      <img src="docs/assets/badges/ci-build-light.svg" alt="CI Build" />
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/download-dark.svg" />
+      <img src="docs/assets/badges/download-light.svg" alt="Download APK" />
     </picture>
   </a>&nbsp;
+  <a href="https://github.com/mrx7014/PulseDL/releases">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/version-dark.svg" />
+      <img src="docs/assets/badges/version-light.svg" alt="Version v1.0.0" />
+    </picture>
+  </a>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/kotlin-dark.svg" />
+    <img src="docs/assets/badges/kotlin-light.svg" alt="Kotlin" />
+  </picture>&nbsp;
   <a href="LICENSE">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/license-dark.svg" />
-      <img src="docs/assets/badges/license-light.svg" alt="GPL-3.0" />
+      <img src="docs/assets/badges/license-light.svg" alt="License GPL-3.0" />
     </picture>
   </a>&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/android-dark.svg" />
-    <img src="docs/assets/badges/android-light.svg" alt="Android 7.0+" />
-  </picture>&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/m3-expressive-dark.svg" />
-    <img src="docs/assets/badges/m3-expressive-light.svg" alt="Material 3 Expressive" />
-  </picture>&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/ytdlp-dark.svg" />
-    <img src="docs/assets/badges/ytdlp-light.svg" alt="yt-dlp · QuickJS" />
-  </picture>
+  <a href="https://github.com/yt-dlp/yt-dlp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/ytdlp-dark.svg" />
+      <img src="docs/assets/badges/ytdlp-light.svg" alt="Powered by yt-dlp" />
+    </picture>
+  </a>
 </p>
 
 <p>
