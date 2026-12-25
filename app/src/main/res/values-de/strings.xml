@@ -70,7 +70,7 @@
     <string name="settings_language">Sprache</string>
     <string name="language_system">Systemstandard</string>
     <string name="settings_save_folder">Speicherordner</string>
-    <string name="settings_save_folder_default">Standard (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">Standard (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">Ordner wählen</string>
     <string name="settings_reset_folder">Standard nutzen</string>
     <string name="settings_engine_title">yt-dlp-Engine</string>

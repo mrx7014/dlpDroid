@@ -93,9 +93,9 @@ jobs:
           echo "version=${CLEAN_VER}" >> "$GITHUB_OUTPUT"
 
           mkdir -p release-apks
-          cp app/build/outputs/apk/release/app-arm64-v8a-release*.apk "release-apks/PulseDL-${TAG}-arm64-v8a.apk"
-          cp app/build/outputs/apk/release/app-armeabi-v7a-release*.apk "release-apks/PulseDL-${TAG}-armeabi-v7a.apk"
-          cp app/build/outputs/apk/release/app-universal-release*.apk "release-apks/PulseDL-${TAG}-universal.apk"
+          cp app/build/outputs/apk/release/app-arm64-v8a-release*.apk "release-apks/dlpDroid-${TAG}-arm64-v8a.apk"
+          cp app/build/outputs/apk/release/app-armeabi-v7a-release*.apk "release-apks/dlpDroid-${TAG}-armeabi-v7a.apk"
+          cp app/build/outputs/apk/release/app-universal-release*.apk "release-apks/dlpDroid-${TAG}-universal.apk"
 
           (cd release-apks && sha256sum *.apk > checksums.txt)
           ls -lh release-apks/
@@ -103,7 +103,7 @@ jobs:
       - name: Upload APKs as workflow artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: pulsedl-${{ steps.meta.outputs.tag }}-apks
+          name: dlpdroid-${{ steps.meta.outputs.tag }}-apks
           path: release-apks/*
           if-no-files-found: error
 
@@ -134,11 +134,11 @@ jobs:
           notes = f"""<div align="center">
             <picture>
               <source media="(prefers-color-scheme: dark)" srcset="https://github.com/{repo}/blob/main/docs/assets/banner-dark.jpg?raw=true">
-              <img alt="PulseDL {tag}" src="https://github.com/{repo}/blob/main/docs/assets/banner-light.jpg?raw=true" width="100%">
+              <img alt="dlpDroid {tag}" src="https://github.com/{repo}/blob/main/docs/assets/banner-light.jpg?raw=true" width="100%">
             </picture>
           </div>
 
-          **PulseDL {tag}** — A modern, open-source Android GUI for `yt-dlp` built with Jetpack Compose and Material 3 Expressive, with QuickJS, FFmpeg, and aria2c bundled in.
+          **dlpDroid {tag}** — A modern, open-source Android GUI for `yt-dlp` built with Jetpack Compose and Material 3 Expressive, with QuickJS, FFmpeg, and aria2c bundled in.
 
           ### What's New
           {changes}
@@ -146,9 +146,9 @@ jobs:
           ### Which APK should I download?
           | Device | File |
           | :--- | :--- |
-          | Most modern 64-bit phones *(recommended)* | `PulseDL-{tag}-arm64-v8a.apk` |
-          | Older 32-bit ARM phones | `PulseDL-{tag}-armeabi-v7a.apk` |
-          | Any device (all ABIs included) | `PulseDL-{tag}-universal.apk` |
+          | Most modern 64-bit phones *(recommended)* | `dlpDroid-{tag}-arm64-v8a.apk` |
+          | Older 32-bit ARM phones | `dlpDroid-{tag}-armeabi-v7a.apk` |
+          | Any device (all ABIs included) | `dlpDroid-{tag}-universal.apk` |
 
           > Full history in [CHANGELOG.md](https://github.com/{repo}/blob/main/CHANGELOG.md) · Verify integrity with `checksums.txt`.
           """
@@ -164,12 +164,12 @@ jobs:
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release edit "$TAG" \
-              --title "PulseDL $TAG" \
+              --title "dlpDroid $TAG" \
               --notes-file release-notes.md
             gh release upload "$TAG" release-apks/* --clobber
           else
             gh release create "$TAG" release-apks/* \
-              --title "PulseDL $TAG" \
+              --title "dlpDroid $TAG" \
               --notes-file release-notes.md \
               --latest
           fi

@@ -70,7 +70,7 @@
     <string name="settings_language">Idioma</string>
     <string name="language_system">Padrão do sistema</string>
     <string name="settings_save_folder">Pasta de destino</string>
-    <string name="settings_save_folder_default">Padrão (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">Padrão (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">Escolher pasta</string>
     <string name="settings_reset_folder">Usar padrão</string>
     <string name="settings_engine_title">Motor yt-dlp</string>

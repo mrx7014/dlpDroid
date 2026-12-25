@@ -70,7 +70,7 @@
     <string name="settings_language">Bahasa</string>
     <string name="language_system">Default sistem</string>
     <string name="settings_save_folder">Folder penyimpanan</string>
-    <string name="settings_save_folder_default">Default (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">Default (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">Pilih folder</string>
     <string name="settings_reset_folder">Gunakan default</string>
     <string name="settings_engine_title">Mesin yt-dlp</string>

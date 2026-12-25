@@ -70,7 +70,7 @@
     <string name="settings_language">语言</string>
     <string name="language_system">系统默认</string>
     <string name="settings_save_folder">保存文件夹</string>
-    <string name="settings_save_folder_default">默认 (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">默认 (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">选择文件夹</string>
     <string name="settings_reset_folder">恢复默认</string>
     <string name="settings_engine_title">yt-dlp 引擎</string>

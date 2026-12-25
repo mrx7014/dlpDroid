@@ -70,7 +70,7 @@
     <string name="settings_language">ภาษา</string>
     <string name="language_system">ค่าเริ่มต้นของระบบ</string>
     <string name="settings_save_folder">โฟลเดอร์บันทึก</string>
-    <string name="settings_save_folder_default">ค่าเริ่มต้น (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">ค่าเริ่มต้น (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">เลือกโฟลเดอร์</string>
     <string name="settings_reset_folder">ใช้ค่าเริ่มต้น</string>
     <string name="settings_engine_title">เอนจิน yt-dlp</string>

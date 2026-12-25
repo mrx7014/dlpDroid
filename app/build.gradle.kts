@@ -14,7 +14,7 @@ val appVersionCode = 100
 val appVersionName = "1.0.0"
 
 android {
-    namespace = "com.pulsedl.app"
+    namespace = "com.dlpdroid.app"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -22,7 +22,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.pulsedl.app"
+        applicationId = "com.dlpdroid.app"
         minSdk = 24
         targetSdk = 37
         versionCode = appVersionCode

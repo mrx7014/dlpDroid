@@ -70,7 +70,7 @@
     <string name="settings_language">Dil</string>
     <string name="language_system">Sistem varsayılanı</string>
     <string name="settings_save_folder">Kayıt klasörü</string>
-    <string name="settings_save_folder_default">Varsayılan (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">Varsayılan (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">Klasör seç</string>
     <string name="settings_reset_folder">Varsayılanı kullan</string>
     <string name="settings_engine_title">yt-dlp motoru</string>

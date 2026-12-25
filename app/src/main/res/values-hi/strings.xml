@@ -70,7 +70,7 @@
     <string name="settings_language">भाषा</string>
     <string name="language_system">सिस्टम डिफ़ॉल्ट</string>
     <string name="settings_save_folder">सेव फ़ोल्डर</string>
-    <string name="settings_save_folder_default">डिफ़ॉल्ट (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">डिफ़ॉल्ट (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">फ़ोल्डर चुनें</string>
     <string name="settings_reset_folder">डिफ़ॉल्ट उपयोग करें</string>
     <string name="settings_engine_title">yt-dlp इंजन</string>

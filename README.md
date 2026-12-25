@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.jpg">
-    <img alt="PulseDL — Android GUI for yt-dlp" src="docs/assets/banner-light.jpg" width="100%">
+    <img alt="dlpDroid — Android GUI for yt-dlp" src="docs/assets/banner-light.jpg" width="100%">
   </picture>
 
   <h3>A modern, open-source Android GUI for yt-dlp with QuickJS, FFmpeg, and aria2c built in.</h3>
@@ -19,7 +19,7 @@
   </p>
 
   <p>
-    PulseDL brings the complete power of <code>yt-dlp</code> to Android in a single-activity Jetpack Compose app.<br>
+    dlpDroid brings the complete power of <code>yt-dlp</code> to Android in a single-activity Jetpack Compose app.<br>
     Everything runs locally on your device — no cloud servers, no ads, no tracking.
   </p>
 
@@ -34,11 +34,11 @@
 
 ---
 
-## Why PulseDL?
+## Why dlpDroid?
 
 Running `yt-dlp` on Android usually means juggling Termux scripts, missing JavaScript runtimes, broken background jobs, or simplified downloaders that hide format selection, trimming, subtitles, and custom flags.
 
-PulseDL puts the entire `yt-dlp` toolchain directly on your phone — with **QuickJS**, **FFmpeg 7.1**, and **aria2c** bundled inside the APK — wrapped in a responsive Material 3 interface backed by WorkManager so downloads keep running reliably in the background.
+dlpDroid puts the entire `yt-dlp` toolchain directly on your phone — with **QuickJS**, **FFmpeg 7.1**, and **aria2c** bundled inside the APK — wrapped in a responsive Material 3 interface backed by WorkManager so downloads keep running reliably in the background.
 
 ---
 
@@ -83,13 +83,13 @@ PulseDL puts the entire `yt-dlp` toolchain directly on your phone — with **Qui
 
 #### Which APK should I download?
 
-PulseDL ships three installable release APKs bundling Python, QuickJS, FFmpeg, and aria2c:
+dlpDroid ships three installable release APKs bundling Python, QuickJS, FFmpeg, and aria2c:
 
 | Your device | APK file |
 | :--- | :--- |
-| Most modern phones and tablets (64-bit, `arm64-v8a`) | `PulseDL-v1.0.0-arm64-v8a.apk` |
-| Older 32-bit ARM phones (`armeabi-v7a`) | `PulseDL-v1.0.0-armeabi-v7a.apk` |
-| Any device (universal, larger download) | `PulseDL-v1.0.0-universal.apk` |
+| Most modern phones and tablets (64-bit, `arm64-v8a`) | `dlpDroid-v1.0.0-arm64-v8a.apk` |
+| Older 32-bit ARM phones (`armeabi-v7a`) | `dlpDroid-v1.0.0-armeabi-v7a.apk` |
+| Any device (universal, larger download) | `dlpDroid-v1.0.0-universal.apk` |
 
 - **Not sure?** Choose `arm64-v8a` for almost all modern phones, or `universal` if unsure.
 - Every release includes `checksums.txt` (SHA-256) and full release notes in [CHANGELOG.md](CHANGELOG.md).
@@ -105,7 +105,7 @@ Requires **JDK 21** and Android SDK **`platforms;android-37.1`** + **`build-tool
 
 ```bash
 git clone https://github.com/mrx7014/PulseDL.git
-cd PulseDL
+cd dlpDroid
 
 ./gradlew testDebugUnitTest   # Run unit tests (22 tests)
 ./gradlew assembleDebug       # Build split Debug APKs (arm64-v8a & armeabi-v7a)
@@ -115,17 +115,17 @@ cd PulseDL
 <details>
 <summary><b>Architecture & Project Structure</b></summary>
 
-PulseDL uses **MVVM + Unidirectional Data Flow (UDF)** with Hilt, Room, DataStore Preferences, WorkManager (`FOREGROUND_SERVICE_DATA_SYNC`), Coil 3, and `youtubedl-android:0.18.1` (`useLegacyPackaging = true`).
+dlpDroid uses **MVVM + Unidirectional Data Flow (UDF)** with Hilt, Room, DataStore Preferences, WorkManager (`FOREGROUND_SERVICE_DATA_SYNC`), Coil 3, and `youtubedl-android:0.18.1` (`useLegacyPackaging = true`).
 
 ```text
-app/src/main/java/com/pulsedl/app/
+app/src/main/java/com/dlpdroid/app/
 ├── core/
 │   ├── database/     # Room entities & DAOs (DownloadTask, History, CommandTemplate)
 │   ├── datastore/    # DataStore Preferences repository
 │   ├── di/           # Hilt modules
 │   ├── model/        # MediaInfo, MediaFormat, DownloadConfig, AppSettings, YtDlpError
 │   ├── storage/      # OutputFileExporter (SAF/MediaStore), CookieManagerStore, DownloadArchiveManager
-│   ├── ui/           # PulseDlTheme, ExpressiveComponents
+│   ├── ui/           # DlpDroidTheme, ExpressiveComponents
 │   ├── util/         # Formatters, FormatSelectionHelper, PlaylistRangeParser, NetscapeCookieFormatter
 │   ├── worker/       # DownloadQueueCoordinator, DownloadWorker (FGS), DownloadNotificationManager
 │   └── ytdlp/        # YtDlpEngine, YtDlpCommandBuilder, YtDlpOutputParser, YtDlpErrorMapper, LiveLogBus
@@ -146,7 +146,7 @@ app/src/main/java/com/pulsedl/app/
 
 ## Languages
 
-PulseDL includes **12 built-in languages** with instant per-app switching and full **RTL** layout support:
+dlpDroid includes **12 built-in languages** with instant per-app switching and full **RTL** layout support:
 
 English · العربية *(RTL)* · Français · 简体中文 · Español · ไทย · Bahasa Indonesia · हिन्दी · Deutsch · Português · Русский · Türkçe
 
@@ -154,7 +154,7 @@ English · العربية *(RTL)* · Français · 简体中文 · Español · �
 
 ## Acknowledgments
 
-PulseDL stands on the shoulders of great open-source projects:
+dlpDroid stands on the shoulders of great open-source projects:
 
 - **[youtubedl-android](https://github.com/yausername/youtubedl-android):** Embedded Python, QuickJS, FFmpeg, aria2c, and yt-dlp runtime for Android.
 - **[yt-dlp](https://github.com/yt-dlp/yt-dlp):** The core media extraction and download engine.
@@ -170,10 +170,10 @@ PulseDL stands on the shoulders of great open-source projects:
 
 ## License & Copyright
 
-**PulseDL** is Free Software: you can use, study, share, and improve it at your will.
+**dlpDroid** is Free Software: you can use, study, share, and improve it at your will.
 It is distributed under the **GNU General Public License v3.0 (GPL-3.0)** — see [LICENSE](LICENSE).
 
-> Any project redistributing or deriving from PulseDL's source code (including the bundled `youtubedl-android` components) must also be licensed under **GPL-3.0**.
+> Any project redistributing or deriving from dlpDroid's source code (including the bundled `youtubedl-android` components) must also be licensed under **GPL-3.0**.
 
 ---
 

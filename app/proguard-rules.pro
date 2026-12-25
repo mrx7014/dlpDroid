@@ -13,11 +13,11 @@
 -keepclasseswithmembers class kotlinx.serialization.json.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keep,includedescriptorclasses class com.pulsedl.app.**$$serializer { *; }
--keepclassmembers class com.pulsedl.app.** {
+-keep,includedescriptorclasses class com.dlpdroid.app.**$$serializer { *; }
+-keepclassmembers class com.dlpdroid.app.** {
     *** Companion;
 }
--keepclasseswithmembers class com.pulsedl.app.** {
+-keepclasseswithmembers class com.dlpdroid.app.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 

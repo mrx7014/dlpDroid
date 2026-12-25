@@ -70,7 +70,7 @@
     <string name="settings_language">Idioma</string>
     <string name="language_system">Predeterminado del sistema</string>
     <string name="settings_save_folder">Carpeta de guardado</string>
-    <string name="settings_save_folder_default">Predeterminada (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">Predeterminada (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">Elegir carpeta</string>
     <string name="settings_reset_folder">Usar predeterminada</string>
     <string name="settings_engine_title">Motor yt-dlp</string>

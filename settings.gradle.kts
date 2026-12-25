@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PulseDL"
+rootProject.name = "dlpDroid"
 include(":app")

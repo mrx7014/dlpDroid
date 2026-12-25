@@ -70,7 +70,7 @@
     <string name="settings_language">اللغة</string>
     <string name="language_system">لغة النظام</string>
     <string name="settings_save_folder">مجلد الحفظ</string>
-    <string name="settings_save_folder_default">الافتراضي (Movies / Music / Downloads · PulseDL)</string>
+    <string name="settings_save_folder_default">الافتراضي (Movies / Music / Downloads · dlpDroid)</string>
     <string name="settings_choose_folder">اختيار مجلد</string>
     <string name="settings_reset_folder">استعادة الافتراضي</string>
     <string name="settings_engine_title">محرك yt-dlp</string>
