@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="32" viewBox="0 0 164 32" role="img" aria-label="Language: Kotlin">
+  <path d="M16.0,0.0 H92.0 Q96.0,0.0 96.0,4.0 V28.0 Q96.0,32.0 92.0,32.0 H16.0 Q0.0,32.0 0.0,16.0 V16.0 Q0.0,0.0 16.0,0.0 Z" fill="#2B2930"/>
+  <g transform="translate(10, 9.5) scale(0.54)" fill="#E6E0E9" opacity="0.88">
+    <path d="M4 4h16l-8 8 8 8H4V4z"/>
+  </g>
+  <text x="27" y="20.2" fill="#E6E0E9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Language</text>
+  <path d="M102.5,0.0 H147.5 Q163.5,0.0 163.5,16.0 V16.0 Q163.5,32.0 147.5,32.0 H102.5 Q98.5,32.0 98.5,28.0 V4.0 Q98.5,0.0 102.5,0.0 Z" fill="#0842A0"/>
+  <text x="131.0" y="20.2" text-anchor="middle" fill="#D3E3FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Kotlin</text>
+</svg>

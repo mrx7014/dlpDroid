@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="56" viewBox="0 0 204 56" role="img" aria-label="LATEST BUILDS Actions APKs">
+  <rect x="0" y="0" width="204" height="56" rx="28" fill="#EADDFF"/>
+  <rect x="9" y="9" width="38" height="38" rx="14" fill="#D0BCFF"/>
+  <g transform="translate(17, 17) scale(0.92)" fill="#21005D">
+    <path d="M5 20h14v-2H5v2zm7-18v10.17l3.59-3.58L17 10l-5 5-5-5 1.41-1.41L11 12.17V2h2z"/>
+  </g>
+  <text x="58" y="22" fill="#4F378B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8">LATEST BUILDS</text>
+  <text x="58" y="40.5" fill="#21005D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Actions APKs</text>
+</svg>
