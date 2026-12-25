@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="56" viewBox="0 0 168 56" role="img" aria-label="AUTO-UPDATES Obtainium">
-  <rect x="0" y="0" width="168" height="56" rx="28" fill="#2B2930"/>
-  <rect x="9" y="9" width="38" height="38" rx="14" fill="#403C48"/>
-  <g transform="translate(17, 17) scale(0.92)" fill="#E6E0E9">
-    <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 3.5a6.5 6.5 0 016.22 4.6l-1.92.58A4.5 4.5 0 0012 7.5c-2.48 0-4.5 2.02-4.5 4.5 0 2.05 1.38 3.79 3.26 4.33l-.58 1.92A6.5 6.5 0 0112 5.5zm0 3.5l4 4h-2.7v4.5h-2.6V13H8l4-4z"/>
-  </g>
-  <text x="58" y="22" fill="#CAC4D0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8">AUTO-UPDATES</text>
-  <text x="58" y="40.5" fill="#E6E0E9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Obtainium</text>
-</svg>

@@ -9,7 +9,6 @@
   <p>
   <a href="https://github.com/mrx7014/PulseDL/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="docs/assets/badges/pill/get-github-light.svg" height="56"></picture></a>
   <a href="https://github.com/mrx7014/PulseDL/actions/workflows/android-build.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-actions-dark.svg"><img alt="Latest Actions APKs" src="docs/assets/badges/pill/get-actions-light.svg" height="56"></picture></a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/mrx7014/PulseDL/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-obtainium-dark.svg"><img alt="Auto-updates on Obtainium" src="docs/assets/badges/pill/get-obtainium-light.svg" height="56"></picture></a>
   </p>
   <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/split/android-dark.svg"><img alt="Android 7.0+" src="docs/assets/badges/split/android-light.svg" height="32"></picture>
@@ -80,7 +79,6 @@ PulseDL puts the entire `yt-dlp` toolchain directly on your phone — with **Qui
 <div align="center">
   <a href="https://github.com/mrx7014/PulseDL/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="docs/assets/badges/pill/get-github-light.svg" height="56"></picture></a>
   <a href="https://github.com/mrx7014/PulseDL/actions/workflows/android-build.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-actions-dark.svg"><img alt="Latest Actions APKs" src="docs/assets/badges/pill/get-actions-light.svg" height="56"></picture></a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/mrx7014/PulseDL/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-obtainium-dark.svg"><img alt="Auto-updates on Obtainium" src="docs/assets/badges/pill/get-obtainium-light.svg" height="56"></picture></a>
 </div>
 
 #### Which APK should I download?
