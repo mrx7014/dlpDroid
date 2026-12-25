@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="36" viewBox="0 0 236 36" role="img" aria-label="Bundled: FFmpeg + aria2c">
+  <rect x="0.5" y="0.5" width="235" height="35" rx="17.5" fill="#C4EED0" stroke="#A6E3B7" stroke-width="1"/>
+  <rect x="5" y="5" width="26" height="26" rx="10" fill="#A6E3B7"/>
+  <g transform="translate(10.5, 10.5) scale(0.625)" fill="#072711">
+    <path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z"/>
+  </g>
+  <text x="38" y="22.2" fill="#072711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Bundled</text>
+  <rect x="98" y="4.5" width="133" height="27" rx="13.5" fill="#A6E3B7"/>
+  <text x="164.5" y="22.2" text-anchor="middle" fill="#072711" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">FFmpeg + aria2c</text>
+</svg>

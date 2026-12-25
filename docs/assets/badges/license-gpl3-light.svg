@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="179" height="36" viewBox="0 0 179 36" role="img" aria-label="License: GPL-3.0">
+  <rect x="0.5" y="0.5" width="178" height="35" rx="17.5" fill="#EADDFF" stroke="#D0BCFF" stroke-width="1"/>
+  <rect x="5" y="5" width="26" height="26" rx="10" fill="#D0BCFF"/>
+  <g transform="translate(10.5, 10.5) scale(0.625)" fill="#21005D">
+    <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1 14l-3.5-3.5 1.41-1.41L11 13.17l4.59-4.58L17 10l-6 6z"/>
+  </g>
+  <text x="38" y="22.2" fill="#21005D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">License</text>
+  <rect x="98" y="4.5" width="76" height="27" rx="13.5" fill="#D0BCFF"/>
+  <text x="136.0" y="22.2" text-anchor="middle" fill="#21005D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">GPL-3.0</text>
+</svg>

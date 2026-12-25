@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="243" height="36" viewBox="0 0 243 36" role="img" aria-label="Material 3: Expressive 1.5">
+  <rect x="0.5" y="0.5" width="242" height="35" rx="17.5" fill="#FFD8E4" stroke="#FFB8CE" stroke-width="1"/>
+  <rect x="5" y="5" width="26" height="26" rx="10" fill="#FFB8CE"/>
+  <g transform="translate(10.5, 10.5) scale(0.625)" fill="#31111D">
+    <path d="M12 2l2.2 2.4 3.2-.6 1 3.1 3.1 1-.6 3.2L22 13.3l-2.4 2.2.6 3.2-3.1 1-1 3.1-3.2-.6L10.7 22l-2.2-2.4-3.2.6-1-3.1-3.1-1 .6-3.2L2 10.7l2.4-2.2-.6-3.2 3.1-1 1-3.1 3.2.6L12 2zm0 6.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/>
+  </g>
+  <text x="38" y="22.2" fill="#31111D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Material 3</text>
+  <rect x="118" y="4.5" width="120" height="27" rx="13.5" fill="#FFB8CE"/>
+  <text x="178.0" y="22.2" text-anchor="middle" fill="#31111D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Expressive 1.5</text>
+</svg>
