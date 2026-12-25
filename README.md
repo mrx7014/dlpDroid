@@ -7,12 +7,12 @@
   <h3>A modern, open-source Android GUI for yt-dlp with QuickJS, FFmpeg, and aria2c built in.</h3>
 
   <p>
-  <a href="https://github.com/mrx7014/PulseDL/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="docs/assets/badges/pill/get-github-light.svg" height="56"></picture></a>
-  <a href="https://github.com/mrx7014/PulseDL/actions/workflows/android-build.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-actions-dark.svg"><img alt="Latest Actions APKs" src="docs/assets/badges/pill/get-actions-light.svg" height="56"></picture></a>
+  <a href="https://github.com/mrx7014/dlpDroid/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="docs/assets/badges/pill/get-github-light.svg" height="56"></picture></a>
+  <a href="https://github.com/mrx7014/dlpDroid/actions/workflows/android-build.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-actions-dark.svg"><img alt="Latest Actions APKs" src="docs/assets/badges/pill/get-actions-light.svg" height="56"></picture></a>
   </p>
   <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/split/android-dark.svg"><img alt="Android 7.0+" src="docs/assets/badges/split/android-light.svg" height="32"></picture>
-  <a href="https://github.com/mrx7014/PulseDL/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/split/version-dark.svg"><img alt="Version v1.0.0" src="docs/assets/badges/split/version-light.svg" height="32"></picture></a>
+  <a href="https://github.com/mrx7014/dlpDroid/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/split/version-dark.svg"><img alt="Version v1.0.0" src="docs/assets/badges/split/version-light.svg" height="32"></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/split/language-dark.svg"><img alt="Language: Kotlin" src="docs/assets/badges/split/language-light.svg" height="32"></picture>
   <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/split/license-dark.svg"><img alt="License: GPL-3.0" src="docs/assets/badges/split/license-light.svg" height="32"></picture></a>
   <a href="https://github.com/yt-dlp/yt-dlp"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/split/engine-dark.svg"><img alt="Engine: yt-dlp" src="docs/assets/badges/split/engine-light.svg" height="32"></picture></a>
@@ -77,8 +77,8 @@ dlpDroid puts the entire `yt-dlp` toolchain directly on your phone — with **Qu
 ## Download
 
 <div align="center">
-  <a href="https://github.com/mrx7014/PulseDL/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="docs/assets/badges/pill/get-github-light.svg" height="56"></picture></a>
-  <a href="https://github.com/mrx7014/PulseDL/actions/workflows/android-build.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-actions-dark.svg"><img alt="Latest Actions APKs" src="docs/assets/badges/pill/get-actions-light.svg" height="56"></picture></a>
+  <a href="https://github.com/mrx7014/dlpDroid/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="docs/assets/badges/pill/get-github-light.svg" height="56"></picture></a>
+  <a href="https://github.com/mrx7014/dlpDroid/actions/workflows/android-build.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/pill/get-actions-dark.svg"><img alt="Latest Actions APKs" src="docs/assets/badges/pill/get-actions-light.svg" height="56"></picture></a>
 </div>
 
 #### Which APK should I download?
@@ -104,7 +104,7 @@ dlpDroid ships three installable release APKs bundling Python, QuickJS, FFmpeg, 
 Requires **JDK 21** and Android SDK **`platforms;android-37.1`** + **`build-tools;37.0.0`**.
 
 ```bash
-git clone https://github.com/mrx7014/PulseDL.git
+git clone https://github.com/mrx7014/dlpDroid.git
 cd dlpDroid
 
 ./gradlew testDebugUnitTest   # Run unit tests (22 tests)
