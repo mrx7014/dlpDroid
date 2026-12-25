@@ -83,15 +83,16 @@ PulseDL puts the entire `yt-dlp` toolchain directly on your phone — with **Qui
 
 #### Which APK should I download?
 
-PulseDL ships per-ABI split APKs to keep download sizes smaller while bundling Python, QuickJS, FFmpeg, and aria2c:
+PulseDL ships three installable release APKs bundling Python, QuickJS, FFmpeg, and aria2c:
 
 | Your device | APK file |
 | :--- | :--- |
-| Most modern phones and tablets (64-bit, `arm64-v8a`) | `app-arm64-v8a-release.apk` |
-| Older 32-bit ARM phones (`armeabi-v7a`) | `app-armeabi-v7a-release.apk` |
+| Most modern phones and tablets (64-bit, `arm64-v8a`) | `PulseDL-v1.0.0-arm64-v8a.apk` |
+| Older 32-bit ARM phones (`armeabi-v7a`) | `PulseDL-v1.0.0-armeabi-v7a.apk` |
+| Any device (universal, larger download) | `PulseDL-v1.0.0-universal.apk` |
 
-- **Not sure?** Choose `arm64-v8a` — it works on virtually all modern Android phones.
-- Latest CI builds are automatically uploaded under **GitHub Actions → Artifacts** (`pulsedl-debug-apks` and `pulsedl-release-apks`).
+- **Not sure?** Choose `arm64-v8a` for almost all modern phones, or `universal` if unsure.
+- Every release includes `checksums.txt` (SHA-256) and full release notes in [CHANGELOG.md](CHANGELOG.md).
 
 ### Requirements
 **Minimum Requirement:** Android 7.0+ (API 24) · **Target SDK:** 37
