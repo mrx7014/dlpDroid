@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="121" height="36" viewBox="0 0 121 36" role="img" aria-label="Features">
-  <rect x="0.5" y="0.5" width="120" height="35" rx="17.5" fill="#EADDFF" stroke="#D0BCFF" stroke-width="1"/>
-  <rect x="5" y="5" width="26" height="26" rx="10" fill="#D0BCFF"/>
-  <g transform="translate(10.5, 10.5) scale(0.625)" fill="#21005D">
-    <path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2zm7 12l1 2.8 2.8 1-2.8 1-1 2.8-1-2.8-2.8-1 2.8-1 1-2.8z"/>
-  </g>
-  <text x="38" y="22.2" fill="#21005D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Features</text>
-</svg>
