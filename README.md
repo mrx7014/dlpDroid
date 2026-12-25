@@ -48,13 +48,44 @@
   </a>
 </p>
 
+<!-- Row 2: Balanced Material 3 Expressive Outlined Assist Chips (26px) -->
 <p>
-  <a href="#features">Features</a> &nbsp;·&nbsp;
-  <a href="#material-3-expressive">Material 3 Expressive</a> &nbsp;·&nbsp;
-  <a href="#languages">Languages</a> &nbsp;·&nbsp;
-  <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
-  <a href="#building-from-source">Build</a> &nbsp;·&nbsp;
-  <a href="#license">License</a>
+  <a href="#features">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/nav-features-dark.svg" />
+      <img src="docs/assets/badges/nav-features-light.svg" alt="Features" />
+    </picture>
+  </a>&nbsp;
+  <a href="#material-3-expressive">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/nav-m3e-dark.svg" />
+      <img src="docs/assets/badges/nav-m3e-light.svg" alt="M3 Expressive" />
+    </picture>
+  </a>&nbsp;
+  <a href="#languages">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/nav-languages-dark.svg" />
+      <img src="docs/assets/badges/nav-languages-light.svg" alt="Languages" />
+    </picture>
+  </a>&nbsp;
+  <a href="#architecture">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/nav-arch-dark.svg" />
+      <img src="docs/assets/badges/nav-arch-light.svg" alt="Architecture" />
+    </picture>
+  </a>&nbsp;
+  <a href="#building-from-source">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/nav-build-dark.svg" />
+      <img src="docs/assets/badges/nav-build-light.svg" alt="Build" />
+    </picture>
+  </a>&nbsp;
+  <a href="#license">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/badges/nav-license-dark.svg" />
+      <img src="docs/assets/badges/nav-license-light.svg" alt="License" />
+    </picture>
+  </a>
 </p>
 
 <br />

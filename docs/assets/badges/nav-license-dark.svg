@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="26" viewBox="0 0 85 26" role="img" aria-label="License">
+  <rect x="0.5" y="0.5" width="84" height="25" rx="12.5" fill="#1D1B20" stroke="#49454F" stroke-width="1"/>
+  <g transform="translate(8.5, 7) scale(0.5)" fill="#D0BCFF">
+    <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1 14l-3.5-3.5 1.41-1.41L11 13.17l4.59-4.58L17 10l-6 6z"/>
+  </g>
+  <text x="26" y="16.8" fill="#E6E0E9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">License</text>
+</svg>
